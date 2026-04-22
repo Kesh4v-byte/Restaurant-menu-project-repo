@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Delicious Bites Restaurant</title>
+
+    <style>
+        /* ===== General Styling ===== */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836');
+            background-size: cover;
+            background-attachment: fixed;
+            color: #333;
+        }
+
+        /* ===== Overlay for readability ===== */
+        .overlay {
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+        }
+
+        /* ===== Navbar ===== */
+        nav {
+            background-color: #8B0000;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* ===== Header ===== */
+        header {
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 {
+            color: #8B0000;
+        }
+
+        /* ===== Menu Section ===== */
+        .menu-section {
+            border: 2px solid #8B0000;
+            margin: 20px auto;
+            padding: 20px;
+            width: 80%;
+            border-radius: 10px;
+        }
+
+        .menu-section h2 {
+            color: #8B0000;
+            text-align: center;
+        }
+
+        /* ===== Menu Items ===== */
+        .menu-item {
+            margin: 15px 0;
+            padding: 10px;
+            border-bottom: 1px solid #ccc;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .menu-item img {
+            width: 100px;
+            height: 100px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .menu-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .menu-item h3 {
+            margin: 0;
+            color: #333;
+        }
+
+        .menu-item p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            text-align: center;
+            background-color: #8B0000;
+            color: white;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="overlay">
+
+        <!-- ===== Navbar ===== -->
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <!-- ===== Header ===== -->
+        <header>
+            <h1>🍴 Delicious Bites Restaurant</h1>
+            <p>Fresh • Tasty • Affordable</p>
+        </header>
+
+        <!-- ===== Starters (UL) ===== -->
+        <div class="menu-section">
+            <h2>Starters</h2>
+            <ul>
+
+                <li class="menu-item">
+                    <img src=https://imgs.search.brave.com/BXgq-fxgzIdXV1wx43r78ZfJp3WSoouRvM9gBHl1LtY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNDcv/NDM2LzQyMy9zbWFs/bC9mcmllZC1zcHJp/bmctcm9sbC13aXRo/LXByYXduLXBob3Rv/LmpwZw>
+                    <div>
+                        <h3>Spring Rolls</h3>
+                        <p>Crispy rolls filled with fresh veggies and spices.</p>
+                    </div>
+                </li>
+
+                <li class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950">
+                    <div>
+                        <h3>samosa</h3>
+                        <p>Fried crispy layer outside soft mashed potato with flavourfull species inside.</p>
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+
+        <!-- ===== Main Course (OL) ===== -->
+        <div class="menu-section">
+            <h2>Main Course</h2>
+            <ol>
+
+                <li class="menu-item">
+                    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+                    <div>
+                        <h3>Paneer Butter Masala</h3>
+                        <p>Rich creamy curry with soft paneer cubes.</p>
+                    </div>
+                </li>
+
+                <li class="menu-item">
+                    <img src=https://imgs.search.brave.com/o7_t5t1D8DhsHrsTfsK96iUBOszTssK_LNjjbvxlQF8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tYWRo/dXJhc3JlY2lwZS5j/b20vd3AtY29udGVu/dC91cGxvYWRzLzIw/MjMvMDMvVmVnLUJp/cnlhbmktNC5qcGc>
+                    <div>
+                        <h3>Veg Biryani</h3>
+                        <p>Fragrant rice cooked with vegetables and spices.</p>
+                    </div>
+                </li>
+
+            </ol>
+        </div>
+
+        <!-- ===== Desserts (UL) ===== -->
+        <div class="menu-section">
+            <h2>Desserts</h2>
+            <ul>
+
+                <li class="menu-item">
+                    <img src="https://imgs.search.brave.com/7hTKFU7jIv_2PpJuenfO75ZscPxDH41YkV4Zqtt3Teo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9qb3lm/b29kc3Vuc2hpbmUu/Y29tL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDIzLzA0L2Jlc3Qt/Y2hvY29sYXRlLWNh/a2UtcmVjaXBlLWZy/b20tc2NyYXRjaC0x/LmpwZw">
+                    <div>
+                        <h3>Chocolate Cake</h3>
+                        <p>Soft and rich chocolate layered cake.</p>
+                    </div>
+                </li>
+
+                <li class="menu-item">
+                    <img src="https://imgs.search.brave.com/8Q58aey7GcS99Y3XZy5XFOFCNpckfUMgXJlGfbe0K6Y/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvNDc0/MjU5OTEwL3Bob3Rv/L2ljZS1jcmVhbS5q/cGc_cz02MTJ4NjEy/Jnc9MCZrPTIwJmM9/azVuWFJ0Zm5uRW5t/MURVQVhib0c1dFhm/M2VOT3R6R2x0cTRa/V1F6aDd4bz0">
+                    <div>
+                        <h3>Ice Cream</h3>
+                        <p>Cold and creamy dessert in multiple flavors.</p>
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+
+        <!-- ===== Beverages (UL) ===== -->
+        <div class="menu-section">
+            <h2>Beverages</h2>
+            <ul>
+
+                <li class="menu-item">
+                    <img src="https://imgs.search.brave.com/VlBSw1ysnLI8bEOa3bZsvEVP2uGgNcSrj2GxIw63MPc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMjE1/OTg2MTcwNi9waG90/by9nbGFzcy1vZi1j/b2xkLWNvZmZlZS1k/cmluay1pY2VkLWxh/dHRlLWFnYWluc3Qt/d2hpdGUtYmFja2dy/b3VuZC1pbi1icmln/aHQtc3VubGlnaHQu/anBnP3M9NjEyeDYx/MiZ3PTAmaz0yMCZj/PVV4Szc4QU8wYldt/ekswUWp6WWRTdEpu/RVB2WDdLVnRya1d3/Y1plRkxPdm89">
+                    <div>
+                        <h3>Cold Coffee</h3>
+                        <p>Chilled coffee with milk and ice cream.</p>
+                    </div>
+                </li>
+
+                <li class="menu-item">
+                    <img src="https://imgs.search.brave.com/F1ptkCQb__etPkcnhEOOGQsSHsLMuEEz7EceGWLvfbc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNzMv/NTc0LzUwOS9zbWFs/bC9mcmVzaGx5LXBy/ZXBhcmVkLWZydWl0/LWp1aWNlLXNpdHMt/YWxvbmdzaWRlLXdo/b2xlLWFuZC1jdXQt/ZnJ1aXQtb24tYS1z/dW5saXQtd29vZGVu/LXN1cmZhY2UtcGhv/dG8uanBlZw">
+                    <div>
+                        <h3>Fresh Juice</h3>
+                        <p>Natural fruit juice with no preservatives.</p>
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+
+        <!-- ===== Footer ===== -->
+        <footer>
+            <p>📍 Chandigarh | 📞 +91 999999999</p>
+            <p>© 2026 Delicious Bites Restaurant</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
